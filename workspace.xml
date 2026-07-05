@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="2947a32f-cf9b-48dc-a869-8e74036236ee" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2
+}</component>
+  <component name="ProjectId" id="3FnBK4PSbbDyUHmswygO2E5emgM" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.About.executor&quot;: &quot;Run&quot;,
+    &quot;Application.AddFaculty.executor&quot;: &quot;Run&quot;,
+    &quot;Application.AddStudent.executor&quot;: &quot;Run&quot;,
+    &quot;Application.EnterMarks.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ExaminationDetails.executor&quot;: &quot;Run&quot;,
+    &quot;Application.FeeStructure.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Login.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Marks.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Splash.executor&quot;: &quot;Run&quot;,
+    &quot;Application.StudentDetails.executor&quot;: &quot;Run&quot;,
+    &quot;Application.StudentFeeForm (1).executor&quot;: &quot;Run&quot;,
+    &quot;Application.StudentFeeForm (2).executor&quot;: &quot;Run&quot;,
+    &quot;Application.StudentFeeForm (3).executor&quot;: &quot;Run&quot;,
+    &quot;Application.StudentFeeForm (4).executor&quot;: &quot;Run&quot;,
+    &quot;Application.StudentFeeForm.executor&quot;: &quot;Run&quot;,
+    &quot;Application.StudentLeave.executor&quot;: &quot;Run&quot;,
+    &quot;Application.StudentLeaveDetails.executor&quot;: &quot;Run&quot;,
+    &quot;Application.TeacherDetails.executor&quot;: &quot;Run&quot;,
+    &quot;Application.TeacherLeave.executor&quot;: &quot;Run&quot;,
+    &quot;Application.TeacherLeaveDetails.executor&quot;: &quot;Run&quot;,
+    &quot;Application.UpdateStudent (1).executor&quot;: &quot;Run&quot;,
+    &quot;Application.UpdateStudent (2).executor&quot;: &quot;Run&quot;,
+    &quot;Application.UpdateStudent (3).executor&quot;: &quot;Run&quot;,
+    &quot;Application.UpdateStudent.executor&quot;: &quot;Run&quot;,
+    &quot;Application.UpdateTeacher.executor&quot;: &quot;Run&quot;,
+    &quot;Application.main_class.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Nabarangpur/ResultSet2xml.jar&quot;,
+    &quot;onboarding.tips.debug.path&quot;: &quot;C:/Nabarangpur/Nabarangpur Pharmacy College Management System/src/Main.java&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Libraries&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;
+  }
+}</component>
+  <component name="RunManager" selected="Application.TeacherLeaveDetails">
+    <configuration name="Splash" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Nabarangpur.pharmacy.college.management.system.Splash" />
+      <module name="Nabarangpur Pharmacy College Management System" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="Nabarangpur.pharmacy.college.management.system.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="StudentDetails" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Nabarangpur.pharmacy.college.management.system.StudentDetails" />
+      <module name="Nabarangpur Pharmacy College Management System" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="Nabarangpur.pharmacy.college.management.system.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="TeacherDetails" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Nabarangpur.pharmacy.college.management.system.TeacherDetails" />
+      <module name="Nabarangpur Pharmacy College Management System" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="Nabarangpur.pharmacy.college.management.system.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="TeacherLeave" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Nabarangpur.pharmacy.college.management.system.TeacherLeave" />
+      <module name="Nabarangpur Pharmacy College Management System" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="Nabarangpur.pharmacy.college.management.system.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="TeacherLeaveDetails" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Nabarangpur.pharmacy.college.management.system.TeacherLeaveDetails" />
+      <module name="Nabarangpur Pharmacy College Management System" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="Nabarangpur.pharmacy.college.management.system.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.TeacherLeaveDetails" />
+        <item itemvalue="Application.TeacherLeave" />
+        <item itemvalue="Application.TeacherDetails" />
+        <item itemvalue="Application.StudentDetails" />
+        <item itemvalue="Application.Splash" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="2947a32f-cf9b-48dc-a869-8e74036236ee" name="Changes" comment="" />
+      <created>1782700896151</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1782700896151</updated>
+    </task>
+    <servers />
+  </component>
+</project>
